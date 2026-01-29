@@ -1,4 +1,4 @@
-# Smart Voting
+
 
 A modern, web-based voting and decision platform. Smart Voting allows users to participate in polls, cast votes securely, and view results in a clear, user-friendly interface. Built as a responsive web app using a lightweight, scalable stack.
 
@@ -52,3 +52,5 @@ Make sure you have installed:
 ```bash
 git clone https://github.com/<your-username>/smart-voting.git
 cd smart-voting
+Web Description
+ 5f0872c7a40422a354738aeaafc8daf47f8b3dfb
